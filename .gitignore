@@ -1,0 +1,6 @@
+rubiks-cube-solver-01-run-20261206-kit/
+*.tar.gz
+*.md.orig
+kit.md
+try-*.bin
+out/
